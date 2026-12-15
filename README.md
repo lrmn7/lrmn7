@@ -43,8 +43,9 @@ I am curious about technology and enjoy creating things across different interes
 
 ## Personal Projects
 
-- [Listune](https://listune.app/) - Discord music bots.
+- [Sore](https://sorebot.xyz/) - Discord music bots.
 - [Virtual Photography](https://vp.eleremen.dev/) - my in-game photography gallery.
+- [SkillCut](https://skillcut.art) - Free AI skills for motion graphics, talking head & lyric edits
 - [LavaTune](https://lava.listune.app/) - Managed Lavalink hosting platform.
 - [Mailtune](https://mail.listune.app/) - self-hosted temporary email service
 - [Pictune](https://cdn.listune.app/) - a personal image hosting service.
